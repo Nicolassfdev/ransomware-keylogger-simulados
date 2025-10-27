@@ -1,0 +1,2 @@
+# Nenhuma dependência externa necessária para as versões simuladas.
+# Recomenda-se Python 3.8+
